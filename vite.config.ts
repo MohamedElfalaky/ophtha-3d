@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  base: '/ophtha-3d/',
   plugins: [
     react(),
     tailwindcss(),
@@ -19,9 +20,11 @@ export default defineConfig({
         background_color: '#070B12',
         display: 'standalone',
         orientation: 'landscape',
+        start_url: '/ophtha-3d/',
+        scope: '/ophtha-3d/',
         icons: [
           {
-            src: '/icon.svg',
+            src: 'icon.svg',
             sizes: 'any',
             type: 'image/svg+xml',
             purpose: 'any maskable',
